@@ -1,6 +1,107 @@
 {
-  "generated_at": null,
+  "generated_at": "2026-11-23T09:25:30Z",
   "source": "https://download.geofabrik.de/asia/iran-latest.osm.pbf",
-  "note": "هنوز استخراج نشده. بعد از اولین اجرای موفق Actions پر می‌شود.",
-  "provinces": {}
+  "version_tag": "20261123",
+  "provinces": {
+    "tehran": {
+      "id": "tehran",
+      "name_fa": "تهران",
+      "name_en": "Tehran",
+      "version": "20261123",
+      "updated": "2026-11-23",
+      "size_mb": 10.44,
+      "file": "data/tehran-roads.osm.pbf",
+      "url": "https://github.com/riazilab/Hud2-Offline-Data/releases/download/v20261123/tehran-roads.osm.pbf"
+    },
+    "alborz": {
+      "id": "alborz",
+      "name_fa": "البرز",
+      "name_en": "Alborz",
+      "version": "20261123",
+      "updated": "2026-11-23",
+      "size_mb": 2.83,
+      "file": "data/alborz-roads.osm.pbf",
+      "url": "https://github.com/riazilab/Hud2-Offline-Data/releases/download/v20261123/alborz-roads.osm.pbf"
+    },
+    "isfahan": {
+      "id": "isfahan",
+      "name_fa": "اصفهان",
+      "name_en": "Isfahan",
+      "version": "20261123",
+      "updated": "2026-11-23",
+      "size_mb": 8.6,
+      "file": "data/isfahan-roads.osm.pbf",
+      "url": "https://github.com/riazilab/Hud2-Offline-Data/releases/download/v20261123/isfahan-roads.osm.pbf"
+    },
+    "fars": {
+      "id": "fars",
+      "name_fa": "فارس",
+      "name_en": "Fars",
+      "version": "20261123",
+      "updated": "2026-11-23",
+      "size_mb": 12.83,
+      "file": "data/fars-roads.osm.pbf",
+      "url": "https://github.com/riazilab/Hud2-Offline-Data/releases/download/v20261123/fars-roads.osm.pbf"
+    },
+    "razavi_khorasan": {
+      "id": "razavi_khorasan",
+      "name_fa": "خراسان رضوی",
+      "name_en": "Razavi Khorasan",
+      "version": "20261123",
+      "updated": "2026-11-23",
+      "size_mb": 10.57,
+      "file": "data/razavi_khorasan-roads.osm.pbf",
+      "url": "https://github.com/riazilab/Hud2-Offline-Data/releases/download/v20261123/razavi_khorasan-roads.osm.pbf"
+    },
+    "east_azerbaijan": {
+      "id": "east_azerbaijan",
+      "name_fa": "آذربایجان شرقی",
+      "name_en": "East Azerbaijan",
+      "version": "20261123",
+      "updated": "2026-11-23",
+      "size_mb": 7.31,
+      "file": "data/east_azerbaijan-roads.osm.pbf",
+      "url": "https://github.com/riazilab/Hud2-Offline-Data/releases/download/v20261123/east_azerbaijan-roads.osm.pbf"
+    },
+    "mazandaran": {
+      "id": "mazandaran",
+      "name_fa": "مازندران",
+      "name_en": "Mazandaran",
+      "version": "20261123",
+      "updated": "2026-11-23",
+      "size_mb": 13.96,
+      "file": "data/mazandaran-roads.osm.pbf",
+      "url": "https://github.com/riazilab/Hud2-Offline-Data/releases/download/v20261123/mazandaran-roads.osm.pbf"
+    },
+    "gilan": {
+      "id": "gilan",
+      "name_fa": "گیلان",
+      "name_en": "Gilan",
+      "version": "20261123",
+      "updated": "2026-11-23",
+      "size_mb": 6.59,
+      "file": "data/gilan-roads.osm.pbf",
+      "url": "https://github.com/riazilab/Hud2-Offline-Data/releases/download/v20261123/gilan-roads.osm.pbf"
+    },
+    "khuzestan": {
+      "id": "khuzestan",
+      "name_fa": "خوزستان",
+      "name_en": "Khuzestan",
+      "version": "20261123",
+      "updated": "2026-11-23",
+      "size_mb": 7.44,
+      "file": "data/khuzestan-roads.osm.pbf",
+      "url": "https://github.com/riazilab/Hud2-Offline-Data/releases/download/v20261123/khuzestan-roads.osm.pbf"
+    },
+    "qom": {
+      "id": "qom",
+      "name_fa": "قم",
+      "name_en": "Qom",
+      "version": "20261123",
+      "updated": "2026-11-23",
+      "size_mb": 1.92,
+      "file": "data/qom-roads.osm.pbf",
+      "url": "https://github.com/riazilab/Hud2-Offline-Data/releases/download/v20261123/qom-roads.osm.pbf"
+    }
+  }
 }
