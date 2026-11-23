@@ -1,0 +1,58 @@
+name: Update Province Extracts
+
+on:
+  schedule:
+    # 03:00 UTC on the 1st of every month
+    - cron: "0 3 1 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Install osmium-tool
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y osmium-tool curl
+
+      - name: Extract provinces
+        env:
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: |
+          python3 scripts/update_provinces.py
+
+      - name: Commit data + versions.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ versions.json || true
+          if git diff --staged --quiet; then
+            echo "No changes"
+          else
+            git commit -m "chore: monthly province road extracts $(date -u +%Y-%m-%d)"
+            git push
+          fi
+
+      - name: Create GitHub Release with PBF assets
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TAG="v$(date -u +%Y%m%d)"
+          if ! ls data/*-roads.osm.pbf 1>/dev/null 2>&1; then
+            echo "No PBF files to release"
+            exit 0
+          fi
+          # delete tag/release if re-run same day
+          gh release delete "$TAG" -y 2>/dev/null || true
+          git tag -f "$TAG"
+          git push -f origin "$TAG" || true
+          gh release create "$TAG" data/*-roads.osm.pbf \
+            --title "Province roads $TAG" \
+            --notes "Automated monthly OSM highway extracts for Hud_2 offline mode."
